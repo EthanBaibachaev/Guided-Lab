@@ -1,4 +1,4 @@
-# Security Operation Labs
+# Security Operations Labs
 
 Guided cybersecurity coursework completed in July 2024 covering Wireshark traffic capture and analysis, Microsoft Defender Antivirus, and Windows Firewall configuration.
 
